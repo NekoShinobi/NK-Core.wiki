@@ -5,7 +5,10 @@ However, some optional arguments will change the command entirely.
 
 ##Teleport Commands##
 
-    /tp [1] (2) (3)
+`
+/tp [1] (2) (3)
+`
+
 ###Usage###
 1. Teleport to the player in argument 1.
 2. Teleport argument 1 to argument 2.
@@ -16,18 +19,27 @@ However, some optional arguments will change the command entirely.
 2. NKCore.tp.other
 3. NKCore.tp.xyz
 
-    /tphere [1]
+`
+/tphere [1]
+`
+
 ###Usage###
 1. Teleport player in argument 1 to you.
 
 ###Permissions###
 1. NKCore.tp.here
 
-    /tpa [1]
+`
+/tpa [1]
+`
+
 ###Usage###
 1. Send a teleport request to player in argument 1.
 
 ###Permissions###
 1. TBD
 
-    /tpaccept
+`
+/tpaccept
+
+`
